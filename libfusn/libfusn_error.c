@@ -77,7 +77,7 @@ int libfusn_error_sprint(
  */
 int libfusn_error_backtrace_fprint(
      libfusn_error_t *error,
-      FILE *stream )
+     FILE *stream )
 {
 	int print_count = 0;
 
